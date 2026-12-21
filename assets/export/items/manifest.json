@@ -1,0 +1,570 @@
+{
+  "units": "1 Blender unit = 1 stud (FBX: Apply Scalings = FBX Units Scale, Z forward, Y up)",
+  "rod_axes": "rod points along Blender -Y (front), tip curves up +Z, reel on -X; grip middle at the origin",
+  "palette": "items_palette.png (embedded in every FBX); faces sample swatch centres, Closest filtering",
+  "items": [
+    {
+      "display": "Carrot",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_01_Carrot.fbx",
+      "icon": "assets/export/items/icons/Plant_01_Carrot.png",
+      "size_studs": [
+        1.225,
+        0.887,
+        2.279
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Strawberry",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_02_Strawberry.fbx",
+      "icon": "assets/export/items/icons/Plant_02_Strawberry.png",
+      "size_studs": [
+        1.291,
+        1.233,
+        1.645
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Blueberry",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_03_Blueberry.fbx",
+      "icon": "assets/export/items/icons/Plant_03_Blueberry.png",
+      "size_studs": [
+        1.473,
+        1.067,
+        1.896
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Sunflower",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_04_Sunflower.fbx",
+      "icon": "assets/export/items/icons/Plant_04_Sunflower.png",
+      "size_studs": [
+        1.934,
+        1.115,
+        2.707
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Bamboo",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_05_Bamboo.fbx",
+      "icon": "assets/export/items/icons/Plant_05_Bamboo.png",
+      "size_studs": [
+        2.1,
+        0.736,
+        2.385
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Golden Apple",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_06_Golden_Apple.fbx",
+      "icon": "assets/export/items/icons/Plant_06_Golden_Apple.png",
+      "size_studs": [
+        1.28,
+        1.217,
+        1.44
+      ],
+      "neon_mesh": "Plant_06_Golden_Apple_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Frostberry",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_07_Frostberry.fbx",
+      "icon": "assets/export/items/icons/Plant_07_Frostberry.png",
+      "size_studs": [
+        1.25,
+        0.907,
+        1.419
+      ],
+      "neon_mesh": "Plant_07_Frostberry_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Coral Bloom",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_08_Coral_Bloom.fbx",
+      "icon": "assets/export/items/icons/Plant_08_Coral_Bloom.png",
+      "size_studs": [
+        1.145,
+        0.851,
+        2.098
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Ember Pepper",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_09_Ember_Pepper.fbx",
+      "icon": "assets/export/items/icons/Plant_09_Ember_Pepper.png",
+      "size_studs": [
+        0.872,
+        0.685,
+        2.252
+      ],
+      "neon_mesh": "Plant_09_Ember_Pepper_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Ancient Fern",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_10_Ancient_Fern.fbx",
+      "icon": "assets/export/items/icons/Plant_10_Ancient_Fern.png",
+      "size_studs": [
+        1.926,
+        1.652,
+        2.076
+      ],
+      "neon_mesh": null,
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Moonflower",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_11_Moonflower.fbx",
+      "icon": "assets/export/items/icons/Plant_11_Moonflower.png",
+      "size_studs": [
+        1.67,
+        1.32,
+        2.118
+      ],
+      "neon_mesh": "Plant_11_Moonflower_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Crystal Lotus",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_12_Crystal_Lotus.fbx",
+      "icon": "assets/export/items/icons/Plant_12_Crystal_Lotus.png",
+      "size_studs": [
+        2.233,
+        2.233,
+        0.935
+      ],
+      "neon_mesh": "Plant_12_Crystal_Lotus_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Starfruit",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_13_Starfruit.fbx",
+      "icon": "assets/export/items/icons/Plant_13_Starfruit.png",
+      "size_studs": [
+        1.869,
+        1.373,
+        0.951
+      ],
+      "neon_mesh": "Plant_13_Starfruit_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Nebula Orchid",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_14_Nebula_Orchid.fbx",
+      "icon": "assets/export/items/icons/Plant_14_Nebula_Orchid.png",
+      "size_studs": [
+        1.65,
+        0.701,
+        2.353
+      ],
+      "neon_mesh": "Plant_14_Nebula_Orchid_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "World Tree",
+      "kind": "plant",
+      "fbx": "assets/export/items/plants/Plant_15_World_Tree.fbx",
+      "icon": "assets/export/items/icons/Plant_15_World_Tree.png",
+      "size_studs": [
+        2.301,
+        2.364,
+        2.876
+      ],
+      "neon_mesh": "Plant_15_World_Tree_Neon",
+      "origin": "bottom centre (ground at z = 0)"
+    },
+    {
+      "display": "Twig Caster",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_01_Twig_Caster.fbx",
+      "icon": "assets/export/items/icons/Rod_01_Twig_Caster.png",
+      "size_studs": [
+        1.276,
+        4.138,
+        0.992
+      ],
+      "neon_mesh": null,
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.7
+      ]
+    },
+    {
+      "display": "Bamboo Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_02_Bamboo_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_02_Bamboo_Rod.png",
+      "size_studs": [
+        0.92,
+        4.133,
+        0.897
+      ],
+      "neon_mesh": null,
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.6
+      ]
+    },
+    {
+      "display": "Vine Caster",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_03_Vine_Caster.fbx",
+      "icon": "assets/export/items/icons/Rod_03_Vine_Caster.png",
+      "size_studs": [
+        0.977,
+        4.128,
+        0.966
+      ],
+      "neon_mesh": null,
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.65
+      ]
+    },
+    {
+      "display": "Woodland Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_04_Woodland_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_04_Woodland_Rod.png",
+      "size_studs": [
+        0.761,
+        4.133,
+        0.916
+      ],
+      "neon_mesh": "Rod_04_Woodland_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.6
+      ]
+    },
+    {
+      "display": "Iron Caster",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_05_Iron_Caster.fbx",
+      "icon": "assets/export/items/icons/Rod_05_Iron_Caster.png",
+      "size_studs": [
+        0.788,
+        4.1,
+        0.794
+      ],
+      "neon_mesh": null,
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.5
+      ]
+    },
+    {
+      "display": "Golden Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_06_Golden_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_06_Golden_Rod.png",
+      "size_studs": [
+        0.77,
+        4.102,
+        0.833
+      ],
+      "neon_mesh": "Rod_06_Golden_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Frost Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_07_Frost_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_07_Frost_Rod.png",
+      "size_studs": [
+        0.746,
+        4.101,
+        0.86
+      ],
+      "neon_mesh": "Rod_07_Frost_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Crystal Caster",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_08_Crystal_Caster.fbx",
+      "icon": "assets/export/items/icons/Rod_08_Crystal_Caster.png",
+      "size_studs": [
+        0.746,
+        4.101,
+        0.849
+      ],
+      "neon_mesh": "Rod_08_Crystal_Caster_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Magma Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_09_Magma_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_09_Magma_Rod.png",
+      "size_studs": [
+        0.774,
+        4.101,
+        0.799
+      ],
+      "neon_mesh": "Rod_09_Magma_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.5
+      ]
+    },
+    {
+      "display": "Dragon Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_10_Dragon_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_10_Dragon_Rod.png",
+      "size_studs": [
+        1.706,
+        4.463,
+        0.897
+      ],
+      "neon_mesh": "Rod_10_Dragon_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.6
+      ]
+    },
+    {
+      "display": "Void Caster",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_11_Void_Caster.fbx",
+      "icon": "assets/export/items/icons/Rod_11_Void_Caster.png",
+      "size_studs": [
+        0.765,
+        4.26,
+        0.901
+      ],
+      "neon_mesh": "Rod_11_Void_Caster_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.5
+      ]
+    },
+    {
+      "display": "Galaxy Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_12_Galaxy_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_12_Galaxy_Rod.png",
+      "size_studs": [
+        0.761,
+        4.102,
+        0.837
+      ],
+      "neon_mesh": "Rod_12_Galaxy_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Divine Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_13_Divine_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_13_Divine_Rod.png",
+      "size_studs": [
+        1.833,
+        4.102,
+        1.387
+      ],
+      "neon_mesh": "Rod_13_Divine_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Celestial Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_14_Celestial_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_14_Celestial_Rod.png",
+      "size_studs": [
+        0.761,
+        4.102,
+        0.841
+      ],
+      "neon_mesh": "Rod_14_Celestial_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Cosmic Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_15_Cosmic_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_15_Cosmic_Rod.png",
+      "size_studs": [
+        1.104,
+        4.102,
+        0.867
+      ],
+      "neon_mesh": "Rod_15_Cosmic_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    },
+    {
+      "display": "Infinity Rod",
+      "kind": "rod",
+      "fbx": "assets/export/items/rods/Rod_16_Infinity_Rod.fbx",
+      "icon": "assets/export/items/icons/Rod_16_Infinity_Rod.png",
+      "size_studs": [
+        0.758,
+        4.101,
+        0.844
+      ],
+      "neon_mesh": "Rod_16_Infinity_Rod_Neon",
+      "origin": "grip middle",
+      "grip_end": [
+        0.0,
+        0.42,
+        0.0
+      ],
+      "tip": [
+        0.0,
+        -3.58,
+        0.55
+      ]
+    }
+  ]
+}

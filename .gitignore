@@ -1,0 +1,18 @@
+# Project place file
+/Grow a Habitat!.rbxlx
+/Attract an Animal.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+
+# Obsidian (docs/ is an Obsidian vault): local app/workspace settings and trash
+.obsidian/
+.trash/
+
+# Voxel pipeline: keep sources, .blend, Data/Clips and sheet.png; skip bulky render frames and GIFs
+assets/export/**/render/
+assets/export/**/*.gif
+__pycache__/
