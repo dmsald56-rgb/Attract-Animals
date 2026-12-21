@@ -10,9 +10,9 @@ Explore a lane of themed biomes, attract wildlife with bait, time your catch, an
 
 The supplied project snapshot contains:
 
-- **160 Luau source files** across `src/shared`, `src/server`, and `src/client`.
+- **159 Luau source files** across `src/shared`, `src/server`, and `src/client`.
 - **38 automated spec modules**, plus the shared test runner.
-- **21 project documentation files** in `docs/`.
+- **23 project documentation files** in `docs/`.
 - **15 biome bands** and a **180-entry species catalogue**. The catalogue defines identities; it does not mean every species has a completed model, behaviour, or released biome.
 - An asset snapshot with **8 `.blend` source files**, **31 `.fbx` files**, and **49 `.png` images**.
 
@@ -94,7 +94,8 @@ Start with:
 - [`docs/DEVELOPMENT_AND_TESTING.md`](docs/DEVELOPMENT_AND_TESTING.md) for setup, test commands, and verification caveats.
 - [`docs/Architecture.md`](docs/Architecture.md) for the implementation notes in the project snapshot.
 - [`docs/Progress.md`](docs/Progress.md) and [`docs/Roadmap.md`](docs/Roadmap.md) for dated development records and planned work.
-- [`docs/Asset Registry.md`](docs/Asset%20Registry.md) for asset sources and recorded usage/licensing notes.
+- [`docs/Asset Registry.md`](docs/Asset%20Registry.md) for the detailed asset inventory.
+- [`ASSET-LICENSES.md`](ASSET-LICENSES.md) for the current redistribution review and outstanding permission checks.
 
 ## Assets and licensing
 
